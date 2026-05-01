@@ -1,0 +1,7 @@
+customtkinter
+playwright
+requests
+python-dotenv
+schedule
+pandas
+pytest
